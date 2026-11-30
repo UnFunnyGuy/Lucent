@@ -37,7 +37,7 @@ room = "2.8.5"
 datastore = "1.3.0"
 
 # Networking (Ktor)
-ktor = "3.6.1"
+ktor = "3.6.2"
 
 # Background Sync & Security
 work = "2.12.0"
